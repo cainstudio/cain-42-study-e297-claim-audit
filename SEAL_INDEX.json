@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e297-claim-audit-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e297-claim-audit-2026-11-25/",
+   "decision_id": "fd_3a7f7e3b2ebf4bc185c6d7d7",
+   "ip_flagged": 0,
+   "merkle_root": "3fb78791d2b370986b98a64f15a5c7e76904ff0ae05805f36595dee61d6bb824",
+   "seal_label": "OMEGA-000000254",
+   "seal_number": 254,
+   "sealed_at": "2026-11-25T16:27:44Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e297_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e297.verify.v1\", \"checks\": 16, \"passed\": 16, \"failed\": [], \"counts\": {\"claims_checked\": 60, \"status_defects\": 16, \"missing_seals\": 2, \"missin"
+  }
+ }
+}

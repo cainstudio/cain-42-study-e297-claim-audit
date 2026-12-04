@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e297-claim-audit-2026-11-25",
+  "seal": "OMEGA-000000254",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T16:27:44Z",
+  "sealed_merkle_root": "3fb78791d2b370986b98a64f15a5c7e76904ff0ae05805f36595dee61d6bb824",
+  "root_matches": true,
+  "study_verdict": "see the bundle report"
+ }
+]
